@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VVB Truck Brokers | SADC Cross-Border Freight &amp; Transporter Network</title>
+<meta name="description" content="Cross-border road freight and transporter network across SADC. South Africa to Botswana, Zimbabwe, Zambia, DRC, Mozambique and Malawi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080A;
+  --surface:#0E1014;
+  --panel:#14171D;
+  --panel-hi:#1B1F27;
+  --border:#262B35;
+  --border-hi:#38404F;
+  --gold:#E5A93C;
+  --gold-hi:#F7BE4F;
+  --gold-dim:rgba(229,169,60,.14);
+  --ink:#0A0B0D;
+  --paper:#F2F2EE;
+  --paper-card:#FFFFFF;
+  --paper-line:#D8D8D2;
+  --text:#F3F4F6;
+  --muted:#9AA2B1;
+  --slate:#525866;
+  --wa:#25D366;
+  --wa-hi:#3BE07C;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:Barlow,system-ui,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  -webkit-text-size-adjust:100%;
+  overflow-x:hidden;
+}
+
+h1,h2,h3,.display{
+  font-family:"Barlow Condensed",Impact,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.015em;
+  line-height:.96;
+}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.ico{display:inline-flex;flex:none;color:inherit}
+.ico svg{width:44px;height:44px;display:block}
+.ico-lg svg{width:60px;height:60px}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;position:relative}
+
+/* ===== BUTTONS ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 24px;
+  font:700 .95rem/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform .12s ease, background .15s ease, border-color .15s ease, color .15s ease;
+  clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
+}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-hi)}
+.btn-wa{background:var(--wa);color:#04200E}
+.btn-wa:hover{background:var(--wa-hi)}
+.btn-outline{background:rgba(255,255,255,.04);border-color:var(--border-hi);color:#fff}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.btn svg{width:19px;height:19px;fill:currentColor;flex:none}
+
+/* ===== TOP CORRIDOR TICKER ===== */
+.ticker{
+  background:var(--gold);color:var(--ink);
+  font:700 .76rem/1 "JetBrains Mono",monospace;
+  text-transform:uppercase;letter-spacing:.08em;
+  border-bottom:1px solid #000;
+  overflow:hidden;white-space:nowrap;
+}
+.ticker-track{
+  display:inline-flex;gap:32px;padding:9px 0;
+  animation:marquee 32s linear infinite;
+}
+.ticker-track span{display:inline-flex;align-items:center;gap:10px}
+.ticker-track span::before{content:"◆";font-size:.65rem}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,242,238,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--paper-line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font:800 1.45rem/1 "Barlow Condensed",sans-serif;
+  text-transform:uppercase;letter-spacing:.05em;text-decoration:none;color:var(--ink);
+}
+.logo-mark{
+  width:34px;height:34px;display:grid;place-items:center;
+  background:var(--gold);color:var(--ink);
+  font-weight:800;font-size:1rem;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%);
+}
+.logo-img{
+  width:44px;height:44px;object-fit:contain;flex:none;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%);
+}
+.logo b{color:#9E6A0C}
+.nav ul{display:none;list-style:none;gap:28px}
+.nav ul a{
+  color:var(--slate);text-decoration:none;font-size:.88rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.07em;transition:color .15s;
+}
+.nav ul a:hover{color:#9E6A0C}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav .btn{min-height:42px;padding:0 16px;font-size:.82rem}
+.nav .btn-outline{display:none;color:var(--ink);border-color:var(--border-hi)}
+.nav .btn-outline:hover{color:#9E6A0C;border-color:#9E6A0C}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;padding:0;overflow:hidden;
+  background:var(--bg);border-bottom:1px solid var(--border);
+  min-height:calc(100vh - 102px);
+  min-height:calc(100svh - 102px);
+  display:flex;align-items:stretch;
+}
+.hero-bg{
+  --hero-img:url("images/hero-desktop.avif");
+  position:absolute;inset:0;
+  background:
+    linear-gradient(95deg,rgba(7,8,10,.96) 0%,rgba(7,8,10,.82) 48%,rgba(7,8,10,.45) 100%),
+    linear-gradient(180deg,rgba(7,8,10,.35) 0%,rgba(7,8,10,.92) 100%),
+    var(--hero-img) center/cover no-repeat,
+    radial-gradient(circle at 75% 30%, #4d3209 0%, #07080A 68%);
+}
+@media(max-width:719px){ .hero-bg{ --hero-img:url("images/hero-mobile.avif"); } }
+/* subtle tactical grid */
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:64px 64px;
+}
+.hero .wrap{
+  position:relative;z-index:2;width:100%;
+  padding-top:clamp(40px,8vh,104px);padding-bottom:clamp(30px,6vh,76px);
+  display:grid;gap:36px;align-items:stretch;
+}
+.hero .wrap > div{
+  display:flex;flex-direction:column;justify-content:flex-start;
+}
+.hero .wrap > div > h1{margin-top:auto}
+.hero .hero-cta{margin-bottom:auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font:700 .78rem/1 "JetBrains Mono",monospace;
+  text-transform:uppercase;letter-spacing:.12em;
+  color:var(--gold);background:var(--gold-dim);
+  border:1px solid rgba(229,169,60,.38);
+  padding:8px 12px;margin-bottom:18px;
+}
+.pulse{
+  width:8px;height:8px;border-radius:50%;background:var(--wa);
+  box-shadow:0 0 0 4px rgba(37,211,102,.2);
+}
+.hero h1{
+  font-size:clamp(2.6rem,min(12vw,17vh),6.8rem);font-weight:800;
+  letter-spacing:.01em;margin-bottom:16px;
+}
+.hero h1 .accent{display:block;color:var(--gold)}
+.hero-sub{
+  max-width:52ch;color:#D0D5DF;font-size:1.1rem;margin-bottom:28px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.corridor-pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
+.corridor-pills span{
+  font:600 .8rem/1 "JetBrains Mono",monospace;
+  background:rgba(20,23,29,.88);border:1px solid var(--border-hi);
+  padding:8px 11px;color:#E5E7EB;
+  display:inline-flex;align-items:center;gap:7px;
+}
+.corridor-pills img{
+  width:22px;height:16px;object-fit:cover;border-radius:2px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.18);
+}
+
+/* Hero Telemetry Panel */
+.hero-board{
+  display:none;
+  background:rgba(14,16,20,.92);
+  border:1px solid var(--border-hi);
+  border-top:3px solid var(--gold);
+  padding:22px;backdrop-filter:blur(10px);
+}
+.board-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--border);
+  font:700 .76rem/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--gold);
+}
+.board-list{display:grid;gap:10px}
+.board-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 12px;background:var(--panel);border:1px solid var(--border);
+}
+.board-row strong{
+  font:700 1.05rem/1.1 "Barlow Condensed",sans-serif;
+  text-transform:uppercase;letter-spacing:.03em;display:block;
+}
+.board-row small{color:var(--muted);font-size:.78rem}
+.badge-open{
+  font:700 .7rem/1 "JetBrains Mono",monospace;
+  color:#04200E;background:var(--wa);padding:5px 8px;white-space:nowrap;
+}
+.board-foot{
+  margin-top:14px;padding-top:12px;border-top:1px solid var(--border);
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  font-size:.82rem;color:var(--muted);
+}
+.board-foot a{color:var(--gold);font-weight:700;text-decoration:none}
+
+/* ===== ADVANTAGE STRIP ===== */
+.stats-band{
+  background:var(--surface);
+  border-bottom:1px solid var(--border);
+  padding:0;
+}
+.stats-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+}
+.stat{
+  padding:22px 18px;border-right:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.stat:nth-child(2n){border-right:0}
+.stat-num{
+  font:800 clamp(1.8rem,4vw,2.5rem)/1 "Barlow Condensed",sans-serif;
+  color:var(--gold);margin-bottom:4px;
+}
+.stat-label{font-size:.88rem;color:#D0D5DF;font-weight:500}
+
+/* ===== SECTION HEADER ===== */
+.sec-head{
+  display:flex;flex-direction:column;gap:12px;margin-bottom:36px;
+  padding-bottom:20px;border-bottom:1px solid var(--border);
+}
+.sec-tag{
+  font:700 .76rem/1 "JetBrains Mono",monospace;
+  text-transform:uppercase;letter-spacing:.12em;color:var(--gold);
+}
+.sec-head h2{font-size:clamp(2.2rem,5.5vw,3.6rem);font-weight:800}
+.sec-head p{color:var(--muted);max-width:56ch;font-size:1.02rem}
+
+/* ===== LIGHT SECTION (HIGH CONTRAST INDUSTRIAL PAPER) ===== */
+.paper-sec{background:var(--paper);color:var(--ink);border-top:1px solid #000;border-bottom:1px solid var(--paper-line)}
+.paper-sec .sec-head{border-bottom-color:var(--paper-line)}
+.paper-sec .sec-tag{color:#9E6A0C}
+.paper-sec .sec-head p{color:var(--slate)}
+
+/* ===== WHY VVB ===== */
+.pillars{display:grid;gap:1px;background:var(--paper-line);border:1px solid var(--paper-line)}
+.pillar{background:var(--paper-card);padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.pillar-idx{
+  font:700 .8rem/1 "JetBrains Mono",monospace;color:#9E6A0C;
+  padding-bottom:10px;border-bottom:1px solid var(--paper-line);
+}
+.pillar h3{font-size:1.75rem;font-weight:800}
+.pillar p{color:var(--slate);font-size:.96rem}
+
+/* ===== SADC CORRIDOR BOARD ===== */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.fbtn{
+  background:var(--panel);color:var(--muted);
+  border:1px solid var(--border-hi);padding:9px 14px;
+  font:700 .78rem/1 "JetBrains Mono",monospace;text-transform:uppercase;
+  cursor:pointer;transition:.15s;
+}
+.fbtn:hover{border-color:var(--gold);color:#fff}
+.fbtn.active{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+.lane-grid{display:grid;gap:12px}
+.lane{
+  display:grid;gap:14px;align-items:center;
+  background:var(--panel);border:1px solid var(--border);
+  border-left:3px solid var(--gold);
+  padding:18px 20px;transition:border-color .15s, background .15s;
+}
+.lane:hover{background:var(--panel-hi);border-color:var(--border-hi);border-left-color:var(--gold-hi)}
+.lane-route{font:800 1.65rem/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.lane-route span{color:var(--gold);margin:0 6px}
+.lane-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px;font-size:.84rem;color:var(--muted)}
+.lane-meta b{color:#E5E7EB;font-weight:600}
+.lane-tags{display:flex;flex-wrap:wrap;gap:6px}
+.lane-tags span{
+  font:600 .72rem/1 "JetBrains Mono",monospace;
+  background:var(--bg);border:1px solid var(--border);
+  padding:6px 9px;color:#CFD5E1;text-transform:uppercase;
+}
+.lane-cta{
+  justify-self:start;
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;border:1px solid var(--gold);color:var(--gold);
+  padding:10px 16px;text-decoration:none;
+  font:700 .82rem/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.06em;
+  transition:.15s;white-space:nowrap;
+}
+.lane-cta:hover{background:var(--gold);color:var(--ink)}
+
+/* ===== FLEET / EQUIPMENT ===== */
+.fleet{display:grid;gap:16px}
+.truck{
+  position:relative;min-height:360px;overflow:hidden;
+  background:var(--panel);border:1px solid var(--border);
+}
+.truck img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .45s ease;filter:contrast(1.06) saturate(.92);
+}
+.truck:hover img{transform:scale(1.04)}
+.truck::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(7,8,10,.15) 0%, rgba(7,8,10,.65) 48%, rgba(7,8,10,.96) 100%);
+}
+.truck-body{
+  position:absolute;inset:auto 0 0 0;z-index:2;padding:24px;
+}
+.truck-spec{
+  display:inline-block;margin-bottom:10px;
+  font:700 .72rem/1 "JetBrains Mono",monospace;text-transform:uppercase;
+  color:var(--ink);background:var(--gold);padding:5px 9px;
+}
+.truck h3{font-size:clamp(2rem,4.5vw,2.75rem);font-weight:800;margin-bottom:8px}
+.truck p{color:#D5DAE3;max-width:46ch;margin-bottom:16px;font-size:.96rem}
+.truck a{
+  display:inline-flex;align-items:center;gap:8px;
+  color:#fff;text-decoration:none;font:700 .85rem/1 Barlow,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+  border-bottom:2px solid var(--gold);padding-bottom:4px;
+}
+.truck a:hover{color:var(--gold)}
+
+/* ===== DISPATCH COMMAND CENTER (UNIFIED FORMS + PROCESS) ===== */
+.dispatch-sec{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.dispatch-grid{display:grid;gap:32px;align-items:start}
+
+.protocol{display:grid;gap:12px}
+.step{
+  display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start;
+  padding:16px;background:var(--panel);border:1px solid var(--border);
+}
+.step-num{
+  width:46px;height:46px;display:grid;place-items:center;
+  background:var(--bg);border:1px solid var(--gold);color:var(--gold);
+  font:800 1.4rem/1 "Barlow Condensed",sans-serif;
+}
+.step h4{font:700 1.05rem/1.2 Barlow,sans-serif;margin-bottom:4px;color:#fff}
+.step p{color:var(--muted);font-size:.9rem}
+
+.console{
+  background:var(--paper-card);color:var(--ink);
+  border:2px solid var(--gold);
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
+}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--panel)}
+.tab-btn{
+  padding:16px 12px;border:0;background:var(--panel);color:var(--muted);
+  font:800 1.05rem/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;
+  cursor:pointer;border-bottom:3px solid transparent;transition:.15s;
+}
+.tab-btn.active{background:#fff;color:var(--ink);border-bottom-color:var(--gold)}
+.tab-panel{display:none;padding:24px}
+.tab-panel.active{display:block}
+.tab-panel h3{font-size:1.9rem;font-weight:800;margin-bottom:4px}
+.tab-panel .sub{color:var(--slate);font-size:.92rem;margin-bottom:18px}
+
+form{display:grid;gap:14px}
+.two{display:grid;gap:14px}
+label{
+  display:grid;gap:6px;
+  font:700 .78rem/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:#272B33;
+}
+input,select,textarea{
+  font:500 16px/1.4 Barlow,sans-serif;
+  padding:12px 12px;border:1px solid #C6CBD4;background:#F9FAFB;color:var(--ink);width:100%;
+  transition:border-color .15s, background .15s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);background:#fff}
+.form-note{font-size:.82rem;color:var(--slate)}
+
+/* ===== FAQ ===== */
+.faq-list{border-top:1px solid var(--paper-line)}
+details{border-bottom:1px solid var(--paper-line);padding:18px 0}
+summary{
+  font:700 1.08rem/1.3 Barlow,sans-serif;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font:700 1.4rem/1 "JetBrains Mono",monospace;color:#9E6A0C;flex:none;
+}
+details[open] summary::after{content:"−"}
+details p{color:var(--slate);margin-top:10px;max-width:68ch;font-size:.96rem}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--bg);color:var(--muted);
+  padding:48px 0 96px;border-top:1px solid var(--border);
+}
+.foot-grid{display:grid;gap:28px}
+.flogo{background:#fff;padding:10px 14px;width:185px;height:auto;margin-bottom:14px}
+.foot-links{display:flex;flex-wrap:wrap;gap:18px;font-size:.9rem}
+.foot-links a{text-decoration:none;color:#D0D5DF}
+.foot-links a:hover{color:var(--gold)}
+
+/* ===== FLOATING WHATSAPP ===== */
+.fab{
+  position:fixed;right:16px;bottom:16px;z-index:60;
+  width:58px;height:58px;border-radius:50%;background:var(--wa);
+  display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45);
+}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+/* ===== RESPONSIVE ===== */
+@media(min-width:720px){
+  .stats-grid{grid-template-columns:repeat(4,1fr)}
+  .stat{border-bottom:0}
+  .stat:nth-child(2n){border-right:1px solid var(--border)}
+  .stat:last-child{border-right:0}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .lane{grid-template-columns:1.3fr 1fr auto}
+  .lane-cta{justify-self:end}
+  .fleet{grid-template-columns:1fr 1fr}
+  .truck:first-child,.truck:last-child{grid-column:1/-1;min-height:460px}
+  .two{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1.4fr 1fr;align-items:end}
+}
+
+@media(min-width:980px){
+  section{padding:88px 0}
+  .nav ul{display:flex}
+  .nav .btn-outline{display:inline-flex}
+  .hero .wrap{
+    grid-template-columns:1fr;
+    padding-top:clamp(56px,10vh,120px);padding-bottom:clamp(40px,7vh,88px);gap:48px;
+  }
+  .pillars{grid-template-columns:repeat(4,1fr)}
+  .dispatch-grid{grid-template-columns:.9fr 1.1fr;gap:48px}
+  .fab{display:none}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- LIVE CORRIDOR TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>JHB ➔ HARARE (BEITBRIDGE)</span>
+    <span>JHB ➔ LUSAKA (CHIRUNDU / KAZUNGULA)</span>
+    <span>JHB ➔ LUBUMBASHI (KASUMBALESA)</span>
+    <span>JHB ➔ GABORONE (TLOKWENG)</span>
+    <span>JHB ➔ MAPUTO (LEBOMBO)</span>
+    <span>JHB ➔ LILONGWE (DEDZA)</span>
+    <span>SA PORTS ➔ SADC COPPERBELT</span>
+    <span>JHB ➔ HARARE (BEITBRIDGE)</span>
+    <span>JHB ➔ LUSAKA (CHIRUNDU / KAZUNGULA)</span>
+    <span>JHB ➔ LUBUMBASHI (KASUMBALESA)</span>
+    <span>JHB ➔ GABORONE (TLOKWENG)</span>
+    <span>JHB ➔ MAPUTO (LEBOMBO)</span>
+    <span>JHB ➔ LILONGWE (DEDZA)</span>
+    <span>SA PORTS ➔ SADC COPPERBELT</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <img class="logo-img" src="images/logo.avif" alt="VVB Truck Brokers" width="44" height="44">
+      <span>VVB <b>Truck Brokers</b></span>
+    </a>
+    <ul>
+      <li><a href="#why">Advantages</a></li>
+      <li><a href="#routes">SADC Lanes</a></li>
+      <li><a href="#fleet">Fleet</a></li>
+      <li><a href="#dispatch">Dispatch Desk</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="#dispatch" data-open-tab="shipper">Need a Truck</a>
+      <a class="btn btn-gold" href="#dispatch" data-open-tab="carrier">Register Truck</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <div>
+      
+      <h1>Got Trucks?<span class="accent">We Move SADC.</span></h1>
+      <p class="hero-sub">Heavy freight brokerage connecting SA &amp; SADC transporters with steady outbound cargo and verified backloads across 7 countries. Upfront rates. Zero empty returns.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#dispatch" data-open-tab="carrier">Register Your Fleet</a>
+        <a class="btn btn-wa" data-wa="Hi VVB Dispatch, I own trucks and want SADC loads." href="#">WhatsApp Dispatch</a>
+        <a class="btn btn-outline" href="#dispatch" data-open-tab="shipper">Book a Truck</a>
+      </div>
+      <div class="corridor-pills">
+        <span><img src="https://flagcdn.com/za.svg" alt="South Africa" width="22" height="16"> ZA</span><span><img src="https://flagcdn.com/bw.svg" alt="Botswana" width="22" height="16"> BW</span><span><img src="https://flagcdn.com/zw.svg" alt="Zimbabwe" width="22" height="16"> ZW</span><span><img src="https://flagcdn.com/zm.svg" alt="Zambia" width="22" height="16"> ZM</span><span><img src="https://flagcdn.com/cd.svg" alt="DR Congo" width="22" height="16"> CD</span><span><img src="https://flagcdn.com/mz.svg" alt="Mozambique" width="22" height="16"> MZ</span><span><img src="https://flagcdn.com/mw.svg" alt="Malawi" width="22" height="16"> MW</span>
+      </div>
+    </div>
+
+    <aside class="hero-board" aria-label="Priority SADC corridors">
+      <div class="board-head">
+        <span>Priority SADC Corridors</span>
+        <span>Active Demand</span>
+      </div>
+      <div class="board-list">
+        <div class="board-row">
+          <div><strong>JHB ➔ Lubumbashi (DRC)</strong><small>Via Beitbridge &amp; Kasumbalesa · Copperbelt</small></div>
+          <span class="badge-open">NEED TRUCKS</span>
+        </div>
+        <div class="board-row">
+          <div><strong>JHB ➔ Lusaka (Zambia)</strong><small>Via Chirundu / Kazungula · General &amp; Bulk</small></div>
+          <span class="badge-open">NEED TRUCKS</span>
+        </div>
+        <div class="board-row">
+          <div><strong>JHB ➔ Harare (Zimbabwe)</strong><small>Via Beitbridge · Tautliners &amp; Flatbeds</small></div>
+          <span class="badge-open">NEED TRUCKS</span>
+        </div>
+        <div class="board-row">
+          <div><strong>JHB ➔ Maputo / Gaborone</strong><small>Via Lebombo / Tlokweng · Rapid Turnaround</small></div>
+          <span class="badge-open">NEED TRUCKS</span>
+        </div>
+      </div>
+      <div class="board-foot">
+        <span>Have an empty truck standing?</span>
+        <a href="#routes">View all lanes &rarr;</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- STATS / VALUE STRIP -->
+<div class="stats-band">
+  <div class="wrap stats-grid">
+    <div class="stat"><div class="stat-num">07</div><div class="stat-label">SADC nations covered end-to-end</div></div>
+    <div class="stat"><div class="stat-num">2-WAY</div><div class="stat-label">Outbound freight + matched backloads</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Rates &amp; terms agreed before dispatch</div></div>
+    <div class="stat"><div class="stat-num">FREE</div><div class="stat-label">Transporter registration via WhatsApp</div></div>
+  </div>
+</div>
+
+<!-- WHY VVB (HIGH-CONTRAST LIGHT EDITORIAL BREAK) -->
+<section class="paper-sec" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">// 01 — Transporter Advantage</span>
+      <h2>You run the iron. We secure the freight.</h2>
+      <p>Built for fleet owners and owner-drivers who want reliable SADC tonnage without chasing shippers or running deadhead back to Gauteng.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Steady loads">
+          <style>
+            @keyframes steady-dash { to { stroke-dashoffset: -24; } }
+            .steady-road { stroke: #DDA338; stroke-dasharray: 6 6; animation: steady-dash 1.2s linear infinite; }
+            @media (prefers-reduced-motion: reduce) { .steady-road { animation: none; } }
+          </style>
+          <g transform="translate(6 0)">
+            <rect x="4" y="16" width="30" height="22" rx="2"/>
+            <path d="M34 24h8l6 7v7H34z"/>
+            <path d="M37 27h4l3.5 4H37z" stroke-width="1.5"/>
+            <circle cx="14" cy="43" r="5"/>
+            <circle cx="43" cy="43" r="5"/>
+          </g>
+          <line x1="2" y1="48" x2="62" y2="48" class="steady-road"/>
+        </svg></span>
+        <span class="pillar-idx">01 / TONNAGE</span>
+        <h3>Steady Outbound</h3>
+        <p>Consistent commercial, mining, and port-cleared freight moving out of Gauteng, Durban, and Richards Bay into SADC.</p>
+      </article>
+      <article class="pillar">
+        <span class="ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Backloads">
+          <style>
+            @keyframes backloads-run { to { stroke-dashoffset: -100; } }
+            .backloads-dot { stroke: #DDA338; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 0.1 99.9; }
+            @media (prefers-reduced-motion: no-preference) { .backloads-dot { animation: backloads-run 3s linear infinite; } }
+          </style>
+          <g transform="translate(0 4)">
+          <path d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+          <path d="M40 22l5 4-5 4"/>
+          <path d="M24 42l-5 4 5 4"/>
+          <g>
+            <circle cx="16" cy="14" r="4.5"/>
+            <path d="M13 17.5 16 24l3-6.5"/>
+          </g>
+          <g>
+            <circle cx="48" cy="14" r="4.5"/>
+            <path d="M45 17.5 48 24l3-6.5"/>
+          </g>
+          <path class="backloads-dot" pathLength="100" d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+          </g>
+        </svg></span>
+        <span class="pillar-idx">02 / BACKLOADS</span>
+        <h3>No Empty Returns</h3>
+        <p>Tell dispatch where your truck offloads. We actively source return cargo along your corridor before you tip.</p>
+      </article>
+      <article class="pillar">
+        <span class="ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Clear rates">
+          <style>
+            @keyframes clear-tick {
+              0%   { stroke-dashoffset: 100; }
+              55%  { stroke-dashoffset: 0; }
+              85%  { stroke-dashoffset: 0; }
+              100% { stroke-dashoffset: 100; }
+            }
+            .clear-tick { stroke: #DDA338; stroke-dasharray: 100; }
+            @media (prefers-reduced-motion: no-preference) { .clear-tick { animation: clear-tick 2.6s ease-in-out infinite; } }
+          </style>
+          <path d="M16 8h22l10 10v38H16z"/>
+          <path d="M38 8v10h10"/>
+          <path d="M22 22h20" stroke-width="1.5"/>
+          <path d="M22 29h14" stroke-width="1.5"/>
+          <path class="clear-tick" pathLength="100" d="M24 42l6 6 12-16"/>
+        </svg></span>
+        <span class="pillar-idx">03 / TRANSPARENCY</span>
+        <h3>Upfront Rates</h3>
+        <p>Full route, commodity, tonnage, and rate visibility before you commit your rig. No guesswork on the road.</p>
+      </article>
+      <article class="pillar">
+        <span class="ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Border support">
+          <style>
+            @keyframes gate-lift {
+              0%, 12% { transform: rotate(0deg); }
+              32%, 68% { transform: rotate(-62deg); }
+              88%, 100% { transform: rotate(0deg); }
+            }
+            @keyframes gate-truck {
+              0%, 30% { transform: translateX(12px); opacity: 0; }
+              36% { opacity: 1; }
+              64% { opacity: 1; }
+              70%, 100% { transform: translateX(38px); opacity: 0; }
+            }
+            .gate-arm { transform-box: view-box; transform-origin: 12px 40px; transform: rotate(-62deg); stroke: #DDA338; }
+            .gate-truck { transform: translateX(26px); }
+            @media (prefers-reduced-motion: no-preference) {
+              .gate-arm { animation: gate-lift 4s ease-in-out infinite; }
+              .gate-truck { animation: gate-truck 4s ease-in-out infinite; }
+            }
+          </style>
+          <line x1="4" y1="54" x2="60" y2="54" stroke-width="1.5"/>
+          <rect x="9" y="38" width="6" height="16" rx="1"/>
+          <g class="gate-arm">
+            <rect x="12" y="38" width="44" height="4" rx="2"/>
+          </g>
+          <g class="gate-truck">
+            <rect x="2" y="42" width="12" height="9" rx="1"/>
+            <path d="M14 44h4l3 4v3h-7z"/>
+            <circle cx="6" cy="52" r="2.5"/>
+            <circle cx="16" cy="52" r="2.5"/>
+          </g>
+        </svg></span>
+        <span class="pillar-idx">04 / BORDERS</span>
+        <h3>Customs Support</h3>
+        <p>Guidance on cross-border manifests, clearing documentation, and border post coordination to keep wheels turning.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE CORRIDOR BOARD -->
+<section id="routes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">// 02 — Active SADC Corridors</span>
+      <h2>Lanes we need trucks on</h2>
+      <p>Filter by destination country and ping our dispatch desk directly with your available truck.</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Filter lanes by country">
+      <button class="fbtn active" data-filter="all">All Corridors</button>
+      <button class="fbtn" data-filter="zw">Zimbabwe</button>
+      <button class="fbtn" data-filter="zm">Zambia</button>
+      <button class="fbtn" data-filter="cd">DRC</button>
+      <button class="fbtn" data-filter="bw">Botswana</button>
+      <button class="fbtn" data-filter="mz">Mozambique</button>
+      <button class="fbtn" data-filter="mw">Malawi</button>
+    </div>
+
+    <div class="lane-grid" id="laneGrid">
+      <div class="lane" data-country="zw">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Harare</div>
+          <div class="lane-meta"><span>Border: <b>Beitbridge</b></span><span>Country: <b>Zimbabwe</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Tautliner</span><span>Flatbed</span><span>Side-Tipper</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Harare (Zimbabwe)." href="#">I have a truck &rarr;</a>
+      </div>
+
+      <div class="lane" data-country="zm">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Lusaka</div>
+          <div class="lane-meta"><span>Border: <b>Chirundu / Kazungula</b></span><span>Country: <b>Zambia</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Tautliner</span><span>Flatbed</span><span>Skeletal</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Lusaka (Zambia)." href="#">I have a truck &rarr;</a>
+      </div>
+
+      <div class="lane" data-country="cd">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Lubumbashi</div>
+          <div class="lane-meta"><span>Border: <b>Kasumbalesa</b></span><span>Region: <b>DRC Copperbelt</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Side-Tipper</span><span>Flatbed</span><span>Low-Bed</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Lubumbashi (DRC)." href="#">I have a truck &rarr;</a>
+      </div>
+
+      <div class="lane" data-country="bw">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Gaborone</div>
+          <div class="lane-meta"><span>Border: <b>Tlokweng / Skilpadshek</b></span><span>Country: <b>Botswana</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Tautliner</span><span>Tipper</span><span>Flatbed</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Gaborone (Botswana)." href="#">I have a truck &rarr;</a>
+      </div>
+
+      <div class="lane" data-country="mz">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Maputo</div>
+          <div class="lane-meta"><span>Border: <b>Lebombo / Ressano Garcia</b></span><span>Country: <b>Mozambique</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Side-Tipper</span><span>Skeletal</span><span>Flatbed</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Maputo (Mozambique)." href="#">I have a truck &rarr;</a>
+      </div>
+
+      <div class="lane" data-country="mw">
+        <div>
+          <div class="lane-route">Johannesburg <span>➔</span> Lilongwe</div>
+          <div class="lane-meta"><span>Border: <b>Dedza / Mwanza</b></span><span>Country: <b>Malawi</b></span></div>
+        </div>
+        <div class="lane-tags"><span>Tautliner</span><span>Flatbed</span></div>
+        <a class="lane-cta" data-wa="Hi VVB, I have a truck for Johannesburg to Lilongwe (Malawi)." href="#">I have a truck &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET / EQUIPMENT -->
+<section id="fleet" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="ico ico-lg" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Tipper">
+        <style>
+          @keyframes tipper-tilt {
+            0%, 15% { transform: rotate(0deg); }
+            45%, 60% { transform: rotate(-25deg); }
+            90%, 100% { transform: rotate(0deg); }
+          }
+          .tipper-bed { transform-box: view-box; transform-origin: 10px 33px; transform: rotate(0deg); stroke: #DDA338; }
+          @media (prefers-reduced-motion: no-preference) { .tipper-bed { animation: tipper-tilt 3s ease-in-out infinite; } }
+        </style>
+        <rect x="9" y="33" width="42" height="4" rx="1"/>
+        <path d="M39 33V21q0-3 3-3h7l7 8v7z"/>
+        <path d="M43 21h5l5 6H43z" stroke-width="1.5"/>
+        <circle cx="15" cy="42" r="5.5"/>
+        <circle cx="46" cy="42" r="5.5"/>
+        <g class="tipper-bed">
+          <rect x="10" y="23" width="28" height="10" rx="1"/>
+        </g>
+      </svg></span>
+      <span class="sec-tag">// 03 — Equipment Classes</span>
+      <h2>Trailers &amp; rigs we place</h2>
+      <p>From 34-ton side-tippers on mining runs to abnormal low-beds—register your configuration.</p>
+    </div>
+    <div class="fleet" id="serviceCards"></div>
+  </div>
+</section>
+
+<!-- DISPATCH COMMAND CENTER (UNIFIED PROTOCOL + TABBED FORMS) -->
+<section class="dispatch-sec" id="dispatch">
+  <div class="wrap dispatch-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:24px">
+        <span class="sec-tag">// 04 — Dispatch Protocol</span>
+        <h2>How we put your truck to work</h2>
+        <p>Fast WhatsApp-first onboarding. Register your fleet once or request a truck for immediate cargo.</p>
+      </div>
+      <div class="protocol">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div><h4>Register Fleet Specs</h4><p>Submit your trailer type, home base, and cross-border countries covered.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div><h4>Receive Matched Loads</h4><p>Our brokers message you directly when freight matches your rig and lane.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div><h4>Lock In The Rate</h4><p>Confirm tonnage, route, border requirements, and rate before wheels roll.</p></div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div><h4>Deliver &amp; Backload</h4><p>Continuous tracking to POD, paperwork sign-off, and return load sourcing.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="console">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" type="button" data-tab="carrier" role="tab" aria-selected="true">I Have Trucks (Get Loads)</button>
+        <button class="tab-btn" type="button" data-tab="shipper" role="tab" aria-selected="false">I Have Cargo (Book Truck)</button>
+      </div>
+
+      <!-- TAB 1: TRANSPORTER REGISTRATION -->
+      <div class="tab-panel active" id="panel-carrier">
+        <h3>Register Your Truck</h3>
+        <p class="sub">Opens WhatsApp with your fleet profile pre-filled for dispatch.</p>
+        <form id="regForm">
+          <div class="two">
+            <label>Your Name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+            <label>Company<input name="company" autocomplete="organization" placeholder="Transport company"></label>
+          </div>
+          <div class="two">
+            <label>Trailer Type
+              <select name="type">
+                <option>Tipper</option>
+                <option>Side-tipper</option>
+                <option>Tautliner</option>
+                <option>Flatbed</option>
+                <option>Skeletal / Container</option>
+                <option>Low-bed / Abnormal</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Number of Trucks<input name="count" inputmode="numeric" required placeholder="e.g. 5"></label>
+          </div>
+          <div class="two">
+            <label>Home Base<input name="base" required placeholder="e.g. Witbank / JHB"></label>
+            <label>Countries Covered<input name="countries" required placeholder="e.g. Zim, Zambia, DRC"></label>
+          </div>
+          <label>Permits / Availability Notes<textarea name="notes" rows="2" placeholder="Cross-border permits, GIT cover, when trucks are standing free"></textarea></label>
+          <button class="btn btn-wa" type="submit">Send Fleet Profile on WhatsApp</button>
+          <p class="form-note">Direct handoff to VVB WhatsApp Dispatch.</p>
+        </form>
+      </div>
+
+      <!-- TAB 2: SHIPPER QUOTE -->
+      <div class="tab-panel" id="panel-shipper">
+        <h3>Request a Truck</h3>
+        <p class="sub">Shippers: tell us your lane and tonnage and we allocate a vetted rig.</p>
+        <form id="quoteForm">
+          <label>Your Name / Company<input name="name" required autocomplete="name" placeholder="Name or company"></label>
+          <div class="two">
+            <label>Collect From<input name="from" required placeholder="e.g. Johannesburg" autocomplete="off"></label>
+            <label>Deliver To<input name="to" required placeholder="e.g. Lusaka, Zambia" autocomplete="off"></label>
+          </div>
+          <div class="two">
+            <label>Cargo Type
+              <select name="cargo">
+                <option>General cargo</option>
+                <option>Bulk / Mining</option>
+                <option>Containers</option>
+                <option>Abnormal / Breakbulk</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Weight (Tons)<input name="weight" inputmode="decimal" placeholder="e.g. 34"></label>
+          </div>
+          <label>Loading Date &amp; Notes<textarea name="notes" rows="2" placeholder="Collection window, packaging, border requirements"></textarea></label>
+          <button class="btn btn-wa" type="submit">Request Truck on WhatsApp</button>
+          <p class="form-note">Fast rate &amp; truck availability confirmation via WhatsApp.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="paper-sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">// 05 — Operations FAQ</span>
+      <h2>Transporter questions</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Does it cost anything to register my trucks?</summary>
+        <p>Registration into the VVB Truck Brokers network is free. Contact us directly on WhatsApp to confirm payment terms and commission structure per load.</p>
+      </details>
+      <details>
+        <summary>What details do I need to get started?</summary>
+        <p>Your trailer configuration, number of trucks, home base, and the SADC countries your permits cover. Ask our desk if you need clarity on specific border permits.</p>
+      </details>
+      <details>
+        <summary>How are loads dispatched to my fleet?</summary>
+        <p>As soon as freight matches your trailer type and preferred corridor, we send the route, tonnage, commodity, and rate straight to your WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Can I register an entire fleet or multiple trailer types?</summary>
+        <p>Yes. Enter your total truck count in the dispatch console above or drop your full fleet list to us on WhatsApp.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <img class="flogo" src="images/logo.avif" alt="VVB Truck Brokers" width="185">
+      <p style="color:#E5E7EB;font-weight:600;margin-bottom:6px">SADC Cross-Border Freight &amp; Transporter Network</p>
+      <p>WhatsApp Dispatch: <a href="#" data-wa="Hi VVB Dispatch!" id="footWa" style="color:var(--gold);font-weight:700;text-decoration:none"></a></p>
+      <p style="margin-top:10px;font-size:.82rem">&copy; <span id="yr"></span> VVB Truck Brokers. All rights reserved.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#why">Advantages</a>
+      <a href="#routes">SADC Lanes</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#dispatch">Dispatch Desk</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" data-wa="Hi VVB, I own trucks and want to register." href="#" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3Zm7.600 18.400c-.3.9-1.800 1.700-2.500 1.800-.6.1-1.400.1-2.200-.1-.5-.2-1.200-.4-2-.8-3.600-1.600-5.900-5.200-6.100-5.400-.2-.2-1.400-1.900-1.400-3.600s.9-2.500 1.200-2.900c.3-.3.700-.4.900-.4h.7c.2 0 .5-.1.800.6l1 2.500c.1.200.1.400 0 .6l-.4.600-.5.600c-.2.200-.4.400-.2.800.2.400 1 1.600 2.100 2.600 1.400 1.300 2.600 1.700 3 1.900.4.200.6.100.8-.1l1.100-1.300c.3-.4.500-.3.900-.2l2.300 1.100c.4.200.6.300.7.400.1.200.1 1-.2 1.900Z"/></svg>
+</a>
+
+<script>
+/* ===== EDIT ME ===== */
+const WA_NUMBER = "27726102001";   // country code + number, no + or spaces
+const PHONE_DISPLAY = "+27 72 610 2001";
+
+const IMG = {
+  bulk: "images/side_tipper.avif",
+  container: "images/tautliner.avif",
+  breakbulk: "images/flatbed.avif",
+  customs: "images/abnormal.avif"
+};
+/* =================== */
+
+const SERVICES = [
+  {img:IMG.bulk, spec:"34T BULK / MINING", t:"Tippers & Side-Tippers", d:"High-volume bulk commodities: chrome ore, coal, grain, aggregate, and mineral concentrates."},
+  {img:IMG.container, spec:"PALLETISED / CURTAINSIDE", t:"Tautliners", d:"Fast side-loaded FMCG, bagged cargo, beverages, and weather-protected commercial freight."},
+  {img:IMG.breakbulk, spec:"STEEL / CONTAINERS", t:"Flatbeds & Skeletals", d:"20ft/40ft shipping containers, structural steel, timber, machinery, and open breakbulk."},
+  {img:IMG.customs, spec:"HEAVY / OVERSIZE", t:"Low-Beds & Abnormal", d:"Out-of-gauge plant, earthmoving equipment, transformers, and specialised permit hauls."}
+];
+
+const waLink = msg => "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+document.getElementById("footWa").textContent = PHONE_DISPLAY;
+
+document.getElementById("serviceCards").innerHTML = SERVICES.map(s =>
+  '<article class="truck">' +
+    '<img loading="lazy" src="' + s.img + '" alt="' + s.t + '">' +
+    '<div class="truck-body">' +
+      '<span class="truck-spec">' + s.spec + '</span>' +
+      '<h3>' + s.t + '</h3>' +
+      '<p>' + s.d + '</p>' +
+      '<a data-wa="Hi VVB, I have ' + s.t + ' available for SADC loads." href="#">Register this rig &rarr;</a>' +
+    '</div>' +
+  '</article>'
+).join("");
+
+/* Wire all WhatsApp triggers */
+document.querySelectorAll("[data-wa]").forEach(el => {
+  if (el.getAttribute("href").length > 1) return;
+  el.href = waLink(el.dataset.wa);
+  el.target = "_blank";
+  el.rel = "noopener";
+});
+
+/* Corridor filter buttons */
+document.querySelectorAll(".fbtn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".fbtn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const target = btn.dataset.filter;
+    document.querySelectorAll("#laneGrid .lane").forEach(lane => {
+      lane.style.display = (target === "all" || lane.dataset.country === target) ? "grid" : "none";
+    });
+  });
+});
+
+/* Dispatch Console Tabs */
+function activateTab(tabName) {
+  document.querySelectorAll(".tab-btn").forEach(b => {
+    const active = b.dataset.tab === tabName;
+    b.classList.toggle("active", active);
+    b.setAttribute("aria-selected", active ? "true" : "false");
+  });
+  document.querySelectorAll(".tab-panel").forEach(p => {
+    p.classList.toggle("active", p.id === "panel-" + tabName);
+  });
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => activateTab(btn.dataset.tab));
+});
+
+document.querySelectorAll("[data-open-tab]").forEach(link => {
+  link.addEventListener("click", () => activateTab(link.dataset.openTab));
+});
+
+/* Transporter WhatsApp Form */
+document.getElementById("regForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const msg = [
+    "Hi VVB, I'd like to register my truck(s).",
+    "Name: " + f.get("name"),
+    f.get("company") ? "Company: " + f.get("company") : "",
+    "Trailer type: " + f.get("type"),
+    "Number of trucks: " + f.get("count"),
+    "Based in: " + f.get("base"),
+    "Countries: " + f.get("countries"),
+    f.get("notes") ? "Notes: " + f.get("notes") : ""
+  ].filter(Boolean).join("\n");
+  window.open(waLink(msg), "_blank", "noopener");
+});
+
+/* Shipper WhatsApp Form */
+document.getElementById("quoteForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const msg = [
+    "Hi VVB, I need a truck for a SADC load.",
+    "Name: " + f.get("name"),
+    "From: " + f.get("from"),
+    "To: " + f.get("to"),
+    "Cargo: " + f.get("cargo"),
+    f.get("weight") ? "Weight: " + f.get("weight") + " t" : "",
+    f.get("notes") ? "Notes: " + f.get("notes") : ""
+  ].filter(Boolean).join("\n");
+  window.open(waLink(msg), "_blank", "noopener");
+});
+</script>
+</body>
+</html>

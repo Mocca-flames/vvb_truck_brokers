@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Backloads">
+  <style>
+    @keyframes backloads-run { to { stroke-dashoffset: -100; } }
+    .backloads-dot { stroke: #DDA338; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 0.1 99.9; }
+    @media (prefers-reduced-motion: no-preference) { .backloads-dot { animation: backloads-run 3s linear infinite; } }
+  </style>
+  <g transform="translate(0 4)">
+  <path d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+  <path d="M40 22l5 4-5 4"/>
+  <path d="M24 42l-5 4 5 4"/>
+  <g>
+    <circle cx="16" cy="14" r="4.5"/>
+    <path d="M13 17.5 16 24l3-6.5"/>
+  </g>
+  <g>
+    <circle cx="48" cy="14" r="4.5"/>
+    <path d="M45 17.5 48 24l3-6.5"/>
+  </g>
+  <path class="backloads-dot" pathLength="100" d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+  </g>
+</svg>

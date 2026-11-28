@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Tipper">
+  <style>
+    @keyframes tipper-tilt {
+      0%, 15% { transform: rotate(0deg); }
+      45%, 60% { transform: rotate(-25deg); }
+      90%, 100% { transform: rotate(0deg); }
+    }
+    .tipper-bed { transform-box: view-box; transform-origin: 10px 33px; transform: rotate(0deg); stroke: #DDA338; }
+    @media (prefers-reduced-motion: no-preference) { .tipper-bed { animation: tipper-tilt 3s ease-in-out infinite; } }
+  </style>
+  <rect x="9" y="33" width="42" height="4" rx="1"/>
+  <path d="M39 33V21q0-3 3-3h7l7 8v7z"/>
+  <path d="M43 21h5l5 6H43z" stroke-width="1.5"/>
+  <circle cx="15" cy="42" r="5.5"/>
+  <circle cx="46" cy="42" r="5.5"/>
+  <g class="tipper-bed">
+    <rect x="10" y="23" width="28" height="10" rx="1"/>
+  </g>
+</svg>

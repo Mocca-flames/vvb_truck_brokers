@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VVB Icons Preview</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,sans-serif;background:#16171A;color:#cfd2d8;padding:24px}
+  h1{font-size:1.1rem;margin-bottom:16px;font-weight:600}
+  .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;margin-bottom:24px}
+  .panel{border-radius:10px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .dark{background:#0A0A0B;color:#F4F5F7;border:1px solid #26272b}
+  .light{background:#F4F5F7;color:#0A0A0B;border:1px solid #E2E5EB}
+  .panel svg{width:64px;height:64px}
+  .panel small{font-size:.75rem;opacity:.6}
+  .label{font-size:.8rem;opacity:.7;margin:8px 0 4px}
+</style>
+</head>
+<body>
+  <h1>VVB Icons &mdash; Preview</h1>
+  <p class="label">Dark #0A0A0B</p>
+  <div class="row" id="dark"></div>
+  <p class="label">Light #F4F5F7</p>
+  <div class="row" id="light"></div>
+
+  <script>
+    const ICONS = [
+      { name: "steady-loads", svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Steady loads">
+  <style>
+    @keyframes steady-dash { to { stroke-dashoffset: -24; } }
+    .steady-road { stroke: #DDA338; stroke-dasharray: 6 6; animation: steady-dash 1.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .steady-road { animation: none; } }
+  </style>
+  <g transform="translate(6 0)">
+    <rect x="4" y="16" width="30" height="22" rx="2"/>
+    <path d="M34 24h8l6 7v7H34z"/>
+    <path d="M37 27h4l3.5 4H37z" stroke-width="1.5"/>
+    <circle cx="14" cy="43" r="5"/>
+    <circle cx="43" cy="43" r="5"/>
+  </g>
+  <line x1="2" y1="48" x2="62" y2="48" class="steady-road"/>
+</svg>` },
+      { name: "backloads", svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Backloads">
+  <style>
+    @keyframes backloads-run { to { stroke-dashoffset: -100; } }
+    .backloads-dot { stroke: #DDA338; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 0.1 99.9; }
+    @media (prefers-reduced-motion: no-preference) { .backloads-dot { animation: backloads-run 3s linear infinite; } }
+  </style>
+  <g transform="translate(0 4)">
+  <path d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+  <path d="M40 22l5 4-5 4"/>
+  <path d="M24 42l-5 4 5 4"/>
+  <g>
+    <circle cx="16" cy="14" r="4.5"/>
+    <path d="M13 17.5 16 24l3-6.5"/>
+  </g>
+  <g>
+    <circle cx="48" cy="14" r="4.5"/>
+    <path d="M45 17.5 48 24l3-6.5"/>
+  </g>
+  <path class="backloads-dot" pathLength="100" d="M16 26H48a10 10 0 0 1 0 20H16a10 10 0 0 1 0-20Z"/>
+  </g>
+</svg>` },
+      { name: "clear-rates", svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Clear rates">
+  <style>
+    @keyframes clear-tick {
+      0%   { stroke-dashoffset: 100; }
+      55%  { stroke-dashoffset: 0; }
+      85%  { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 100; }
+    }
+    .clear-tick { stroke: #DDA338; stroke-dasharray: 100; }
+    @media (prefers-reduced-motion: no-preference) { .clear-tick { animation: clear-tick 2.6s ease-in-out infinite; } }
+  </style>
+  <path d="M16 8h22l10 10v38H16z"/>
+  <path d="M38 8v10h10"/>
+  <path d="M22 22h20" stroke-width="1.5"/>
+  <path d="M22 29h14" stroke-width="1.5"/>
+  <path class="clear-tick" pathLength="100" d="M24 42l6 6 12-16"/>
+</svg>` },
+      { name: "border-support", svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Border support">
+  <style>
+    @keyframes gate-lift {
+      0%, 12% { transform: rotate(0deg); }
+      32%, 68% { transform: rotate(-62deg); }
+      88%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes gate-truck {
+      0%, 30% { transform: translateX(12px); opacity: 0; }
+      36% { opacity: 1; }
+      64% { opacity: 1; }
+      70%, 100% { transform: translateX(38px); opacity: 0; }
+    }
+    .gate-arm { transform-box: view-box; transform-origin: 12px 40px; transform: rotate(-62deg); stroke: #DDA338; }
+    .gate-truck { transform: translateX(26px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .gate-arm { animation: gate-lift 4s ease-in-out infinite; }
+      .gate-truck { animation: gate-truck 4s ease-in-out infinite; }
+    }
+  </style>
+  <line x1="4" y1="54" x2="60" y2="54" stroke-width="1.5"/>
+  <rect x="9" y="38" width="6" height="16" rx="1"/>
+  <g class="gate-arm">
+    <rect x="12" y="38" width="44" height="4" rx="2"/>
+  </g>
+  <g class="gate-truck">
+    <rect x="2" y="42" width="12" height="9" rx="1"/>
+    <path d="M14 44h4l3 4v3h-7z"/>
+    <circle cx="6" cy="52" r="2.5"/>
+    <circle cx="16" cy="52" r="2.5"/>
+  </g>
+</svg>` },
+      { name: "tipper", svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Tipper">
+  <style>
+    @keyframes tipper-tilt {
+      0%, 15% { transform: rotate(0deg); }
+      45%, 60% { transform: rotate(-25deg); }
+      90%, 100% { transform: rotate(0deg); }
+    }
+    .tipper-bed { transform-box: view-box; transform-origin: 10px 33px; transform: rotate(0deg); stroke: #DDA338; }
+    @media (prefers-reduced-motion: no-preference) { .tipper-bed { animation: tipper-tilt 3s ease-in-out infinite; } }
+  </style>
+  <rect x="9" y="33" width="42" height="4" rx="1"/>
+  <path d="M39 33V21q0-3 3-3h7l7 8v7z"/>
+  <path d="M43 21h5l5 6H43z" stroke-width="1.5"/>
+  <circle cx="15" cy="42" r="5.5"/>
+  <circle cx="46" cy="42" r="5.5"/>
+  <g class="tipper-bed">
+    <rect x="10" y="23" width="28" height="10" rx="1"/>
+  </g>
+</svg>` }
+    ];
+    function fill(id){
+      document.getElementById(id).innerHTML = ICONS.map(i =>
+        '<div class="panel">' + i.svg + '<small>' + i.name + '</small></div>'
+      ).join("");
+    }
+    fill("dark"); fill("light");
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Border support">
+  <style>
+    @keyframes gate-lift {
+      0%, 12% { transform: rotate(0deg); }
+      32%, 68% { transform: rotate(-62deg); }
+      88%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes gate-truck {
+      0%, 30% { transform: translateX(12px); opacity: 0; }
+      36% { opacity: 1; }
+      64% { opacity: 1; }
+      70%, 100% { transform: translateX(38px); opacity: 0; }
+    }
+    .gate-arm { transform-box: view-box; transform-origin: 12px 40px; transform: rotate(-62deg); stroke: #DDA338; }
+    .gate-truck { transform: translateX(26px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .gate-arm { animation: gate-lift 4s ease-in-out infinite; }
+      .gate-truck { animation: gate-truck 4s ease-in-out infinite; }
+    }
+  </style>
+  <line x1="4" y1="54" x2="60" y2="54" stroke-width="1.5"/>
+  <rect x="9" y="38" width="6" height="16" rx="1"/>
+  <g class="gate-arm">
+    <rect x="12" y="38" width="44" height="4" rx="2"/>
+  </g>
+  <g class="gate-truck">
+    <rect x="2" y="42" width="12" height="9" rx="1"/>
+    <path d="M14 44h4l3 4v3h-7z"/>
+    <circle cx="6" cy="52" r="2.5"/>
+    <circle cx="16" cy="52" r="2.5"/>
+  </g>
+</svg>

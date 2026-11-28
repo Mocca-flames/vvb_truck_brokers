@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Steady loads">
+  <style>
+    @keyframes steady-dash { to { stroke-dashoffset: -24; } }
+    .steady-road { stroke: #DDA338; stroke-dasharray: 6 6; animation: steady-dash 1.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .steady-road { animation: none; } }
+  </style>
+  <g transform="translate(6 0)">
+    <rect x="4" y="16" width="30" height="22" rx="2"/>
+    <path d="M34 24h8l6 7v7H34z"/>
+    <path d="M37 27h4l3.5 4H37z" stroke-width="1.5"/>
+    <circle cx="14" cy="43" r="5"/>
+    <circle cx="43" cy="43" r="5"/>
+  </g>
+  <line x1="2" y1="48" x2="62" y2="48" class="steady-road"/>
+</svg>

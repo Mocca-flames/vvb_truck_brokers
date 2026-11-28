@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Clear rates">
+  <style>
+    @keyframes clear-tick {
+      0%   { stroke-dashoffset: 100; }
+      55%  { stroke-dashoffset: 0; }
+      85%  { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 100; }
+    }
+    .clear-tick { stroke: #DDA338; stroke-dasharray: 100; }
+    @media (prefers-reduced-motion: no-preference) { .clear-tick { animation: clear-tick 2.6s ease-in-out infinite; } }
+  </style>
+  <path d="M16 8h22l10 10v38H16z"/>
+  <path d="M38 8v10h10"/>
+  <path d="M22 22h20" stroke-width="1.5"/>
+  <path d="M22 29h14" stroke-width="1.5"/>
+  <path class="clear-tick" pathLength="100" d="M24 42l6 6 12-16"/>
+</svg>
